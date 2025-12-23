@@ -1,0 +1,2 @@
+v1
+{"path":"file:///workspace/spark/output/country_agg/part-00000-3949bcf9-2096-47ea-b51e-1df92ac5ae63-c000.snappy.parquet","size":688,"isDir":false,"modificationTime":1766132999033,"blockReplication":1,"blockSize":33554432,"action":"add"}

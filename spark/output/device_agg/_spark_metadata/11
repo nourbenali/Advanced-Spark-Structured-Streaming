@@ -1,0 +1,2 @@
+v1
+{"path":"file:///workspace/spark/output/device_agg/part-00000-934c3010-c47f-4c47-a289-1287d63c6492-c000.snappy.parquet","size":692,"isDir":false,"modificationTime":1766079153162,"blockReplication":1,"blockSize":33554432,"action":"add"}

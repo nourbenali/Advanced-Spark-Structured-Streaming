@@ -1,0 +1,8 @@
+# Kafka Producer Dependencies
+kafka-python==2.0.2
+
+# PySpark Dependencies
+pyspark==3.5.0
+
+# Optional: For better CLI output
+colorama==0.4.6
